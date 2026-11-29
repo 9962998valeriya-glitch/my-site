@@ -8,6 +8,7 @@ color: aliceblue;
 text-align: center;
 padding:30px ;
 padding-top: 85px;
+width:100%;
 }
 nav{
     position: fixed;
