@@ -31,7 +31,12 @@ nav{
  background-color: #2a4ede;
    transform: scale(1.09) translateX(10px);
      box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+h2{
+    display:flex;
  }
+p{
+    display:flex;
+     }
 img{
    border: 2px solid rgb(0, 2, 132); 
    height:400px ;
@@ -49,7 +54,7 @@ footer{
     text-align: center;
  padding: 15px;
  color: rgb(113, 113, 113);
- 
+ position: fixed;
  bottom: 0;
  left: 0;
  width: 100%;
