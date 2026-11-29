@@ -18,3 +18,17 @@ nav{
    padding: 15px;
    width: 100%;
 }
+ nav a,section a{
+ margin: 10px;
+   color: #061964;
+   text-decoration: none;
+   transition: all 0.4s;
+   padding: 10px;
+   display: inline-block;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+ nav a:hover, section a:hover{
+ background-color: #2a4ede;
+   transform: scale(1.09) translateX(10px);
+     box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+ }
